@@ -5,6 +5,6 @@
 * https://github.com/xuhuisheng/lemon
 * BBS http://www.mentaframework.org/Page.mtw
 * 微信开发 http://www.9miao.com/forum-54-1.html
-rest相关
-http://blog.csdn.net/liigo/article/details/45757123
-http://mp.weixin.qq.com/s?__biz=MzA3NDM0ODQwMw==&mid=208060670&idx=1&sn=ce67b8896985e8448137052b338093e0
+*rest相关
+*http://blog.csdn.net/liigo/article/details/45757123
+*http://mp.weixin.qq.com/s?__biz=MzA3NDM0ODQwMw==&mid=208060670&idx=1&sn=ce67b8896985e8448137052b338093e0
