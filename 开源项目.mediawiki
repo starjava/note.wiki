@@ -1,5 +1,6 @@
-  搜狗开源项目管理系统 https://github.com/afrous/Cynthia
-*  Java框架Vert.x https://github.com/vert-x3
+* 学习http://www.jdon.com/course.html  
+* 搜狗开源项目管理系统 https://github.com/afrous/Cynthia
+* Java框架Vert.x https://github.com/vert-x3
 * 学习http://www.w3cschool.cc/
 * 开源社区 http://www.oschina.net/p/eshow
 * http://www.oschina.net/p/jeesite
