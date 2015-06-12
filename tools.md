@@ -1,3 +1,5 @@
-* MetaHandler.js：移动端适配各种屏幕无痛工具脚本 https://github.com/unbug/generator-webappstarter/blob/master/app/templates/app/src/util/MetaHandler.js
+* MetaHandler.js：移动端适配各种屏幕无痛工具脚本 
+* https://github.com/unbug/generator-webappstarter/blob/master/app/templates/app/src/util/MetaHandler.js
 * JQuery生成二维码：https://github.com/jeromeetienne/jquery-qrcode
 * jenkins学习地图 http://blog.csdn.net/feiniao1221/article/details/10259449
+* docker中文社区 http://www.docker.org.cn/
