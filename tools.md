@@ -3,3 +3,4 @@
 * JQuery生成二维码：https://github.com/jeromeetienne/jquery-qrcode
 * jenkins学习地图 http://blog.csdn.net/feiniao1221/article/details/10259449
 * docker中文社区 http://www.docker.org.cn/
+* 阿里数据库中间件 https://github.com/MyCATApache/Mycat-doc
