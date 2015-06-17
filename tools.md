@@ -4,3 +4,4 @@
 * jenkins学习地图 http://blog.csdn.net/feiniao1221/article/details/10259449
 * docker中文社区 http://www.docker.org.cn/
 * 阿里数据库中间件mycat https://github.com/MyCATApache/Mycat-doc http://songwie.com/teachs
+* 权限组件：https://github.com/colddew/ralasafe
