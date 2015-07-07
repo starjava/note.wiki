@@ -6,3 +6,4 @@
 * docker中文社区 http://www.docker.org.cn/
 * 阿里数据库中间件mycat https://github.com/MyCATApache/Mycat-doc http://songwie.com/teachs
 * 权限组件：https://github.com/colddew/ralasafe
+* 开源cms http://blog.csdn.net/qinyu0109/article/details/6712780
