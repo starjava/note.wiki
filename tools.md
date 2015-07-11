@@ -1,3 +1,4 @@
+* 提供报表和OLAP服务的敏捷BI平台 https://github.com/Baidu-ecom/bi-platform
 * google镜像 https://github.com/sxyx2008/DevArticles/issues/99
 * SUI基于boostrap的前端插件 http://sui.taobao.org/sui/docs/index.html
 * MetaHandler.js：移动端适配各种屏幕无痛工具脚本 
