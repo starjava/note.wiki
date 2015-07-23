@@ -1,3 +1,4 @@
+* SQL调优分析工具 https://github.com/mauropagano/sqld360
 * 提供报表和OLAP服务的敏捷BI平台 https://github.com/Baidu-ecom/bi-platform
 * google镜像 https://github.com/sxyx2008/DevArticles/issues/99
 * SUI基于boostrap的前端插件 http://sui.taobao.org/sui/docs/index.html
