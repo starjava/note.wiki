@@ -1,3 +1,4 @@
+* git服务器 https://github.com/gitblit/gitblit
 * git学习 http://gitbook.liuhui998.com/
 * SQL调优分析工具 https://github.com/mauropagano/sqld360
 * 提供报表和OLAP服务的敏捷BI平台 https://github.com/Baidu-ecom/bi-platform
