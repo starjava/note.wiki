@@ -1,3 +1,4 @@
+* https://github.com/zhangkaitao/es JavaEE项目开发脚手架
 * https://github.com/thinkgem/jeesite/ 项目基础骨架
 * https://github.com/suninformation/ymateplatform/wiki 框架
 * https://github.com/Micheal-Bigmac/OA 
