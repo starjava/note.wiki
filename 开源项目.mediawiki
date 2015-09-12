@@ -11,3 +11,4 @@
 *rest相关
 *http://blog.csdn.net/liigo/article/details/45757123
 *http://mp.weixin.qq.com/s?__biz=MzA3NDM0ODQwMw==&mid=208060670&idx=1&sn=ce67b8896985e8448137052b338093e0
+* http://www.open-open.com/lib/view/open1353929237059.html 淘宝开源的SQL自动化审核
