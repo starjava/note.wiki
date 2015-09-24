@@ -1,3 +1,4 @@
+* 分布式配置管理平台 https://github.com/knightliao/disconf
 * git服务器 https://github.com/gitblit/gitblit
 * git学习 http://gitbook.liuhui998.com/
 * git学习文档http://git-scm.com/book/zh/v2
