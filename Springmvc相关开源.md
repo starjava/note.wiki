@@ -20,3 +20,5 @@
 * https://github.com/ggd543/Spring_2.0_technology_manual.git spring 2.0 技术手册>源码和书
 * https://github.com/EdwardLee03/Head_First_Design_Patterns.git 实践《Head First设计模式》中讲解的所有模式代码，然后在JDK 7或Spring源码中找出对应的模式示例，便于更好地理解开源框架的设计。
 * https://github.com/spring-projects/spring-mobile.git 手机端spring框架
+* http://git.oschina.net/mkk/oauth2-shiro oauth2-shiro实现
+* https://github.com/keycloak/keycloak SSO集成方案
