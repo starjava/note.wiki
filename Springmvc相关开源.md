@@ -1,3 +1,4 @@
+* http://git.oschina.net/durcframework/rms 一个权限管理系统,基于durcframework-core+SpringMVC+mybatis+FDUI 权限可精确到按钮级别,不同角色的人登录可看到不同的菜单和按钮. 
 * https://github.com/shuaiweili/Dubbo-Zookeeper-Netty-SpringMVC
 * https://github.com/zhangkaitao/es JavaEE项目开发脚手架
 * https://github.com/thinkgem/jeesite/ 项目基础骨架
