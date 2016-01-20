@@ -1,4 +1,4 @@
-*spring-boot 学习 
+* spring-boot 学习 
 https://www.gitbook.com/book/qbgbook/spring-boot-reference-guide-zh/details
 http://afoo.me/posts/2015-07-09-how-spring-boot-works.html
 http://tianmaying.com/tutorial/spring-security
