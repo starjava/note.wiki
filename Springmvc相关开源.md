@@ -1,3 +1,4 @@
+* ECharts 的 Java 注解框架 http://git.oschina.net/zaoying/EChartsAnnotation?utm_source=tuicool&utm_medium=referral
 * spring-boot 学习 
 https://www.gitbook.com/book/qbgbook/spring-boot-reference-guide-zh/details
 http://afoo.me/posts/2015-07-09-how-spring-boot-works.html
