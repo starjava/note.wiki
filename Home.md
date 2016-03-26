@@ -4,3 +4,14 @@
 *tomcat SSO方案
 http://my.oschina.net/xpbug/blog/198765
 http://www.ibm.com/developerworks/cn/opensource/os-cn-cas/
+
+* https://github.com/codeka/wwmmo 策略类的游戏 – Java 服务端和 Android 客户端。
+* OpenWorm – 运行于浏览器中的小线虫的神经力学模型，其模拟后端都是用 Java 写的。
+* JRAW – Reddit API 的Java 包装器。https://github.com/thatJavaNerd/JRAW
+* XChart – 用于绘制数据的超轻量 Java 库。https://github.com/timmolter/XChart
+* libgdx – 用于创建游戏的开源框架。https://libgdx.badlogicgames.com/
+* Particle Pong – 开源的乒乓类游戏。https://github.com/justinmeister/PongWithLibgdx
+* bitcoinj – Java 实现的比特币协议。https://github.com/bitcoinj/bitcoinj
+* JStrava – Strava API 的 Java 包装器。https://github.com/dustedrob/JStrava
+* JAdventure – 基于 Java 的文字冒险游戏。https://github.com/Progether/JAdventure
+* Aurous – 能方便地从 Youtube 和其他来源的流建立庞大的播放列表和视频转换
