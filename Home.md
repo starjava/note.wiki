@@ -1,3 +1,4 @@
+* resultfull资料 https://github.com/aisuhua/restful-api-design-references?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io  http://www.zhihu.com/topic/19579308/top-answers
 * http://daxue.qq.com/content/online/id/2425  腾讯大学
 * 8个Java开发工具 http://server.zol.com.cn/510/5107342.html
 * https://github.com/tuguangquan/mybatis.git mybatis源码学习
