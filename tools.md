@@ -1,3 +1,4 @@
+* java 自动化测试工具 http://www.oschina.net/p/selion
 * java并行任务框架 https://github.com/linkedin/parseq
 * eclipse源码调试插件 https://github.com/bjmi/m2e.sourcelookup
 * 分布式配置管理平台 https://github.com/knightliao/disconf
