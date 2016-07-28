@@ -1,3 +1,7 @@
+* https://github.com/wosyingjun/beauty_ssm
+* https://github.com/wosyingjun/beauty_ssm_cluster
+* https://github.com/wosyingjun/beauty_ssm_dubbo 
+* http://wosyingjun.iteye.com/blog/2312553?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io java后端框架
 * ECharts 的 Java 注解框架 http://git.oschina.net/zaoying/EChartsAnnotation?utm_source=tuicool&utm_medium=referral
 * spring-boot 学习 
 https://www.gitbook.com/book/qbgbook/spring-boot-reference-guide-zh/details
