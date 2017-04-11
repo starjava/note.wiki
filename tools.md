@@ -1,3 +1,4 @@
+* mysql5.7帮助文档 https://translate.googleusercontent.com/translate_c?depth=2&hl=zh-CN&prev=search&rurl=translate.google.com&sl=en&sp=nmt4&u=https://dev.mysql.com/doc/refman/5.7/en/thread-information.html&usg=ALkJrhiN7pxgIVwOUurxvdUiSafaCCGc1w
 * java 自动化测试工具 http://www.oschina.net/p/selion
 * java并行任务框架 https://github.com/linkedin/parseq
 * eclipse源码调试插件 https://github.com/bjmi/m2e.sourcelookup
