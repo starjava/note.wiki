@@ -25,3 +25,4 @@
 * 很全的js项目https://github.com/wwsun/awesome-javascript
 * 产品 http://www.woshipm.com/pmd/510851.html
 * java 工具 http://www.importnew.com/22447.html
+* VPN https://github.com/XX-net/XX-Net
