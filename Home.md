@@ -2,6 +2,7 @@
 * spring-boot http://gitlore.com/gitlore-git/spring_boot/index.html
 * resultfull资料 https://github.com/aisuhua/restful-api-design-references?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io  http://www.zhihu.com/topic/19579308/top-answers
 * restfull API在线文档 https://github.com/mousycoder/server-api  https://github.com/star7th/showdoc
+* 汇总java生态圈常用技术框架、开源中间件，系统架构、项目管理、经典案例、数据库、常用三方库、线上运维等知识 https://github.com/aalansehaiyang/technology-talk
 * http://daxue.qq.com/content/online/id/2425  腾讯大学
 * 8个Java开发工具 http://server.zol.com.cn/510/5107342.html
 * https://github.com/tuguangquan/mybatis.git mybatis源码学习
