@@ -12,6 +12,7 @@
 http://my.oschina.net/xpbug/blog/198765
 http://www.ibm.com/developerworks/cn/opensource/os-cn-cas/
 
+* 产品&运营资料汇总 https://github.com/aalansehaiyang/product-talk
 * https://github.com/codeka/wwmmo 策略类的游戏 – Java 服务端和 Android 客户端。
 * OpenWorm – 运行于浏览器中的小线虫的神经力学模型，其模拟后端都是用 Java 写的。
 * JRAW – Reddit API 的Java 包装器。https://github.com/thatJavaNerd/JRAW
