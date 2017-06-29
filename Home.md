@@ -1,3 +1,4 @@
+* https://github.com/waylau/books-collection 给程序员的开源、免费图书集合
 * spring社区(微服务)http://spring4all.com/
 * springcloud 中文资料 https://springcloud.cc/
 * spring-boot http://gitlore.com/gitlore-git/spring_boot/index.html
