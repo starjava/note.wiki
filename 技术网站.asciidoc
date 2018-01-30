@@ -1,8 +1,8 @@
-  java资源https://github.com/jobbole
+* java资源https://github.com/jobbole
 * https://github.com/jobbole/awesome-java-cn Java资源大全中文版
-. 架构：http://www.diguage.com/archives/41.html
-. spring教程 http://www.jdon.com/dl/best/springsource.html
-. 集成 http://uml.org.cn/jchgj/jchgj.asp
-. guava http://ifeve.com/google-guava/
-. 小米运维部: 博客 http://noops.me
-*国内大牛博客 https://www.cnblogs.com/beiz/p/5832841.html
+* 架构：http://www.diguage.com/archives/41.html
+* spring教程 http://www.jdon.com/dl/best/springsource.html
+* 集成 http://uml.org.cn/jchgj/jchgj.asp
+* guava http://ifeve.com/google-guava/
+* 小米运维部: 博客 http://noops.me
+* 国内大牛博客 https://www.cnblogs.com/beiz/p/5832841.html
