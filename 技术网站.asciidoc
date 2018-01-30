@@ -5,3 +5,4 @@
 . 集成 http://uml.org.cn/jchgj/jchgj.asp
 . guava http://ifeve.com/google-guava/
 . 小米运维部: 博客 http://noops.me
+*国内大牛博客 https://www.cnblogs.com/beiz/p/5832841.html
