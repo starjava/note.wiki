@@ -1,3 +1,4 @@
+* https://github.com/aalansehaiyang/technology-talk
 * java资源https://github.com/jobbole
 * https://github.com/jobbole/awesome-java-cn Java资源大全中文版
 * 架构：http://www.diguage.com/archives/41.html
