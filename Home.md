@@ -31,3 +31,4 @@ http://www.ibm.com/developerworks/cn/opensource/os-cn-cas/
 * JAdventure – 基于 Java 的文字冒险游戏。https://github.com/Progether/JAdventure
 * Aurous – 能方便地从 Youtube 和其他来源的流建立庞大的播放列表和视频转换
 * redis可视化工具 http://bbs.redis.cn/forum.php?mod=viewthread&tid=661
+* springboot+dubbo https://github.com/bz51/SpringBoot-Dubbo-Docker-Jenkins
