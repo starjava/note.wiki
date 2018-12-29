@@ -1,3 +1,4 @@
+* 小马哥 https://github.com/mercyblitz/tech-weekly springcloud alibaba
 * https://github.com/aalansehaiyang/technology-talk
 * java资源https://github.com/jobbole
 * https://github.com/jobbole/awesome-java-cn Java资源大全中文版
