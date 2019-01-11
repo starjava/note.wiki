@@ -1,3 +1,4 @@
+* 分布式事务 https://github.com/alibaba/fescar 
 * https://github.com/Wechat-Group/weixin-java-tools 微信开发工具包
 * 国内顶尖团队的开源地址  https://github.com/niezhiyang/open_source_team
 * 在线试题 https://git.oschina.net/ocelot/examxx
