@@ -1,4 +1,4 @@
-* AI学习资料  
+* AI学习资料  https://github.com/apachecn/AiLearning
 * 机器学习100天 https://github.com/Avik-Jain/100-Days-of-ML-Code-Chinese-Version
 * 聚合支付 http://www.xxpay.org/
 * 用户体验相关 http://isux.tencent.com/ http://mux.baidu.com/ http://uedc.163.com/
