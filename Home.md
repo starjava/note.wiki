@@ -1,3 +1,4 @@
+* 微信小程序工具汇总 https://github.com/justjavac/awesome-wechat-weapp
 * AI学习资料  https://github.com/apachecn/AiLearning
 * 机器学习100天 https://github.com/Avik-Jain/100-Days-of-ML-Code-Chinese-Version
 * 聚合支付 http://www.xxpay.org/
