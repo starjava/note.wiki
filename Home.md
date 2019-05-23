@@ -1,3 +1,4 @@
+* 互联网 Java 工程师进阶知识完全扫盲 https://github.com/doocs/advanced-java?utm_source=gold_browser_extension
 * 微信小程序工具汇总 https://github.com/justjavac/awesome-wechat-weapp
 * AI学习资料  https://github.com/apachecn/AiLearning
 * 机器学习100天 https://github.com/Avik-Jain/100-Days-of-ML-Code-Chinese-Version
