@@ -1,3 +1,4 @@
+* https://github.com/ctripcorp/C-OCR C-OCR是携程自研的OCR项目，主要包括身份证、护照、火车票、签证等旅游相关证件、材料的识别。 项目包含4个部分，拒识、检测、识别、后处理。
 * 百度云下载工具 https://github.com/proxyee-down-org/proxyee-down
 * 支付相关学习 https://github.com/cocolian
 * 免费SSL证书 https://letsencrypt.org/
